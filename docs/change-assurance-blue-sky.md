@@ -2,7 +2,7 @@
 
 ## Product Direction
 
-Evolve this field integration from one-off path validation into a ServiceNow-native change-assurance workflow. A
+Evolve this Forward Labs integration from one-off path validation into a ServiceNow-native change-assurance workflow. A
 ServiceNow Change Request starts and owns the workflow, the Forward-side conductor gathers and hashes network evidence,
 customer-authorized systems supply deployment and application-health evidence, and ServiceNow retains the bounded
 decision and audit trail.
