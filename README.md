@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/forward-labs.svg">
+    <img src="docs/brand/forward-labs-light.svg" alt="Forward Labs" width="260">
+  </picture>
+</p>
+
 # Forward Change Assurance ServiceNow application
 
 This repository contains one deployment artifact: a customer-owned ServiceNow scoped application built with the
